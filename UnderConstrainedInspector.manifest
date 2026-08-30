@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "com.local.under-constrained-inspector",
+  "author": "Codex",
+  "description": {
+    "": "列出当前草图中未完全约束的元素，并在交互式列表中定位和高亮所选对象。"
+  },
+  "version": "1.0.6",
+  "runOnStartup": true,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}
